@@ -1,0 +1,72 @@
+================================================================================
+ECOSKELETON ULTRA PRO – OFFIZIELLES KOMPLETTPAKET (LINUX, WINDOWS & MACOS)
+================================================================================
+
+1. URHEBERRECHT & ALLEINIGER EIGENTÜMER
+--------------------------------------------------------------------------------
+Alleiniger Eigentümer, Urheber und Rechteinhaber dieser Schriftart und des
+zugehörigen Spar-Konzepts:
+
+    Enrico Siebert (geb. 1978)
+
+Copyright (c) 2026 Enrico Siebert (geb. 1978). Alle Rechte vorbehalten.
+
+Lizenz- und Nutzungsbedingungen:
+- Diese Schriftart darf für private, schulische, behördliche und geschäftliche
+  Zwecke kostenlos installiert, genutzt und in PDF-Dokumente eingebettet werden.
+- Die unveränderte Weitergabe dieses Gesamtpakets ist ausdrücklich erwünscht,
+  sofern der Eigentümer-Vermerk "Enrico Siebert (geb. 1978)" sowie diese Datei
+  vollständig erhalten bleiben.
+- Veränderungen am Namen der Schriftart oder der Verkauf als eigenes Produkt
+  ohne schriftliche Genehmigung von Enrico Siebert (geb. 1978) sind untersagt.
+
+
+2. INHALT DIESES ZIP-PAKETS
+--------------------------------------------------------------------------------
+- LIESMICH_UND_LIZENZ.txt             -> Diese Anleitung & Eigentumsurkunde
+- DRUCKER_GRAUDRUCK_OPTIMIERUNG.txt   -> Detaillierte Anleitung für maximalen
+                                         Toner-/Tintensparmodus im Graudruck
+- EcoSkeleton_Sparvorlage.ott         -> Fertige LibreOffice-Writer-Vorlage
+                                         (10,5 pt & 82 % Dunkelgrau #2E2E2E)
+- install-windows.bat                 -> Automatisches Windows-Installationsskript
+                                         (per Doppelklick installierbar)
+- setup-libreoffice-windows.bat       -> Richtet die Sparvorlage unter Windows
+                                         per Doppelklick in LibreOffice ein
+- install-linux.sh                    -> Automatisches Linux-Installationsskript
+- setup-libreoffice-sparmodus.sh      -> Richtet die Sparvorlage unter Linux ein
+- 99-ecoskeleton-standard.conf        -> Optionale Linux-Systemkonfiguration
+- EcoSkeletonUltra_Volltest_Text.txt  -> Vollständiger Testtext für alle Zeichen
+
+HINWEIS ZUR SCHRIFTDATEI (.ttc / .ttf):
+Legen Sie Ihre Schriftdatei "EcoSkeletonUltra Pro" (.ttc oder .ttf) einfach
+direkt mit in diesen entpackten Ordner, bevor Sie das Installationsskript
+starten – die Skripte erkennen und installieren sie vollautomatisch!
+
+
+3. SCHNELLE INSTALLATION (WINDOWS, LINUX & MACOS)
+--------------------------------------------------------------------------------
+A) WINDOWS (10 / 11) – VOLLAUTOMATISCH PER DOPPELKLICK:
+   1. Entpacken Sie das ZIP-Archiv vollständig in einen normalen Ordner.
+   2. Legen Sie Ihre Schriftdatei (.ttc / .ttf) mit in diesen Ordner.
+   3. Machen Sie einen Doppelklick auf "install-windows.bat" (für systemweite
+      Installation bitte Rechtsklick -> "Als Administrator ausführen").
+   4. Optional: Doppelklick auf "setup-libreoffice-windows.bat", um in
+      LibreOffice Writer unter Windows automatisch 82 % Dunkelgrau (#2E2E2E)
+      als Standardvorlage einzurichten.
+
+B) LINUX – VOLLAUTOMATISCH PER SKRIPT:
+   1. Legen Sie Ihre Schriftdatei (.ttc / .ttf) in diesen entpackten Ordner.
+   2. Öffnen Sie ein Terminal in diesem Ordner (Rechtsklick -> "Im Terminal öffnen").
+   3. Starten Sie die Installation:
+      chmod +x install-linux.sh setup-libreoffice-sparmodus.sh
+      ./install-linux.sh
+      ./setup-libreoffice-sparmodus.sh
+
+   (Tipp: Mit "./install-linux.sh --standard" wird EcoSkeleton Ultra Pro sofort
+   als systemweite Standardschrift für ganz Linux gesetzt.)
+
+C) MACOS:
+   1. Doppelklick auf die Schriftdatei (.ttc / .ttf) -> "Schrift installieren".
+   2. In Word, Pages oder LibreOffice als Schriftfarbe "Dunkelgrau 82 %"
+      (RGB 46/46/46 bzw. Hex #2E2E2E) auswählen.
+================================================================================

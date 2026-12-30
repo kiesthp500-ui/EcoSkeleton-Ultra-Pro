@@ -1,0 +1,21 @@
+================================================================================
+ECOSKELETON ULTRA PRO – VOLL-TESTTEXT FÜR GRAUDRUCK & ALLE ZEICHEN
+Eigentümer & Rechteinhaber: Enrico Siebert (geb. 1978)
+================================================================================
+
+1. DEUTSCHES ALPHABET, UMLAUTE & KERNING
+Großbuchstaben: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Ä Ö Ü ẞ
+Kleinbuchstaben: a b c d e f g h i j k l m n o p q r s t u v w x y z ä ö ü ß
+Testwörter: zulaufen, lesbar, behalten, alle, füllen, Keller, Teller, Pfeil,
+Typografie, Vogel, Wasser, Text, Box, Qual, Straße, GROẞE STRAẞE, Minimum.
+
+2. ZIFFERN, RECHENZEICHEN & WÄHRUNGEN
+0 1 2 3 4 5 6 7 8 9 | 10.000,00 € | 99,95 % | 12,5 ‰ | + - – — = ≠ ± × ÷ < > * / \ | ^ ~ ° µ
+€ $ £ ¥ © ® § & @ # _ | (rund) [eckig] {geschweift} <spitz> | "gerade" „deutsch“ «französisch»
+
+3. EUROPÄISCHE SPRACHEN
+Dès Noël, où un zéphyr haï me vêt de glaçons würmiens, je dîne d’exquis rôtis de bœuf au kir.
+El veloz murciélago hindú comía feliz cardillo y kiwi. La cigüeña tocaba el saxofón.
+Pchnąć w tę łódź jeża lub ośm skrzyń fig. Příliš žluťoučký kůň úpěl ďábelské ódy.
+Blåbærsyltetøy og rødgrød med fløde på øen.
+================================================================================

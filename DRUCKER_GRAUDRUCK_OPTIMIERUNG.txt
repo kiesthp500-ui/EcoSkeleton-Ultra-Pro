@@ -1,0 +1,85 @@
+================================================================================
+VERBESSERUNGSVORSCHLÄGE & ANLEITUNG FÜR DIE DRUCKER-OPTIMIERUNG IM GRAUDRUCK
+Erstellt für: EcoSkeleton Ultra Pro (Eigentümer: Enrico Siebert, geb. 1978)
+================================================================================
+
+WARUM GRAUDRUCK ENTSCHEIDEND IST:
+Selbst die sparsamste Schrift verbraucht unnötig viel Tinte oder Toner, wenn der
+Druckertreiber "Reines Schwarz" (RGB 0/0/0) als sogenanntes "Sattes Schwarz"
+(Rich Black) aus allen vier Farbpatronen (Cyan + Magenta + Gelb + Schwarz)
+zusammenmischt. Mit den folgenden 5 Optimierungen senken Sie den Verbrauch um
+weitere 20 bis 40 Prozent – bei gestochen scharfer Lesbarkeit.
+
+--------------------------------------------------------------------------------
+1. DIE OPTIMALE TEXTFARBE IM SCHREIBPROGRAMM: 82 % DUNKELGRAU (#2E2E2E)
+--------------------------------------------------------------------------------
+- Warum nicht 100 % Schwarz?
+  100 % Schwarz (RGB 0/0/0) triggert bei vielen Tintenstrahl- und Farblaserdruckern
+  die maximale Tropfenmenge bzw. Farb-Beimischung.
+- Warum nicht zu helles Grau (unter 70 %)?
+  Bei sehr feinen Skelettschriften wie EcoSkeleton Ultra Pro brechen Linien
+  unterhalb von 70 % Grau im Entwurfsmodus leicht auf.
+- DER IDEALWERT:
+  * Hex-Code:  #2E2E2E
+  * RGB-Werte: Rot = 46 | Grün = 46 | Blau = 46 (entspricht ca. 82 % Schwarz)
+  Dieser Wert liefert auf weißem Kopierpapier einen satten, ruhigen Kontrast,
+  verhindert das Ausfransen in Papierfasern ("Ink-Bleed") und spart sofort Tinte.
+  (In der beiliegenden "EcoSkeleton_Sparvorlage.ott" ist #2E2E2E bereits fest
+  voreingestellt!)
+
+--------------------------------------------------------------------------------
+2. DAUERHAFTEN GRAUDRUCK-SPARMODUS UNTER WINDOWS EINRICHTEN
+--------------------------------------------------------------------------------
+1. Drücken Sie die Windows-Taste, tippen Sie "Drucker & Scanner" ein und öffnen
+   Sie die Einstellungen.
+2. Klicken Sie auf Ihren Drucker -> "Druckeinstellungen" (oder "Druckereigenschaften"
+   -> Registerkarte "Erweitert" -> "Standardwerte").
+3. Setzen Sie folgende Optionen dauerhaft:
+   - Farbmodus / Farbe:   "Graustufen" oder "Nur schwarze Tinte"
+   - Druckqualität:       "Entwurf" (Draft) oder "Toner sparen / EconoMode"
+   - Papiertyp:           "Normalpapier" (Plain Paper)
+4. Klicken Sie auf "Übernehmen" und "OK". Ab sofort nutzt jedes Windows-Programm
+   automatisch diesen Sparmodus.
+
+--------------------------------------------------------------------------------
+3. DAUERHAFTEN GRAUDRUCK-SPARMODUS UNTER LINUX AKTIVIEREN (CUPS)
+--------------------------------------------------------------------------------
+Schritt 1: Browser öffnen und folgende Adresse aufrufen:
+           http://localhost:631/printers
+
+Schritt 2: Ihren Drucker anklicken -> Menü "Administration" ->
+           "Set Default Options" (Standardeinstellungen festlegen).
+
+Schritt 3: Folgende Werte setzen und speichern:
+           - Color Model / Color Mode:   Grayscale (oder Black / Monochrome)
+           - Print Quality / Resolution: Draft / Economy / 300dpi
+           - Toner Save / EconoMode:     On
+
+Alternativ per Terminal-Befehl (ersetzen Sie DRUCKERNAME durch den Namen aus
+dem Befehl "lpstat -p"):
+  lpoptions -p DRUCKERNAME -o ColorModel=Gray -o EconoMode=True -o Resolution=300dpi
+
+--------------------------------------------------------------------------------
+4. SPEZIALTIPPS FÜR TINTENSTRAHL- VS. LASERDRUCKER
+--------------------------------------------------------------------------------
+- BEI TINTENSTRAHLDRUCKERN (HP, Epson, Canon, Brother Ink):
+  * Wählen Sie mindestens 10 pt bis 10,5 pt Schriftgröße.
+  * Aktivieren Sie "Tintentrocknungszeit" nur bei beidseitigem Druck.
+  * Nutzen Sie ungestrichenes Standard-Kopierpapier (80 g/m²); auf sehr dünnem
+    70-g-Papier können feine Linien leicht durchschlagen.
+
+- BEI LASERDRUCKERN (Brother, Kyocera, HP LaserJet, Lexmark):
+  * Aktivieren Sie im Treiber "Toner-Sparmodus" (EconoMode) UND stellen Sie die
+    "Druckdichte / Kontrast" (Toner Density) im Treiber um 1 bis 2 Stufen nach unten.
+  * Laserdrucker stellen auch 8,5 pt bis 9 pt mit EcoSkeleton Ultra Pro im
+    Graudruck noch gestochen scharf dar.
+
+--------------------------------------------------------------------------------
+5. FORMATIERUNGS-REGELN FÜR MAXIMALE ERSPARNIS IM ALLTAG
+--------------------------------------------------------------------------------
+- Verzichten Sie auf Fettdruck (Bold): EcoSkeleton Ultra Pro ersetzt Fett
+  automatisch durch einen sparsamen Kursiv-Schnitt mit erweiterter Laufweite.
+- Nutzen Sie Unterstreichungen (Strg + U) oder EINZUG statt dicker Balken
+  oder farbig hinterlegter Textkästen.
+- Vermeiden Sie durchgehende GROSSBUCHSTABEN bei langen Überschriften.
+================================================================================
